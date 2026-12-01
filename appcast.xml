@@ -70,7 +70,7 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
             <description xml:lang="zh-Hans"><![CDATA[
               <h1 dir="auto">TranSeek v1.0.4</h1><h1 dir="auto"> TranSeek 的新特性</h1><h3 dir="auto">元素</h3><ul dir="auto"><li>键盘提示现在会跟随您当前使用的键盘布局，使在非美式键盘布局上更容易输入提示。</li><li>对于双键提示，输入第一个字符后，第二个字符会变暗。</li><li>使用 Elements 模式可以浏览 macOS 通知中心的辅助控件，包括受支持的小部件控件。</li></ul><h3 dir="auto">滚动</h3><ul dir="auto"><li>为编号滚动标签选择<strong>“内嵌徽章”</strong>和<strong>“边缘标签”</strong>样式。</li><li>在模式编辑器预览中查看您选择的颜色和边框样式。</li><li>关闭会话时，滚动条叠加层会逐渐消失。</li></ul><h3 dir="auto">字母</h3><ul dir="auto"><li>字母模式会在您选择的语言支持的情况下首先尝试更快的文本识别，如果快速识别失败，则会再次尝试更准确的识别。</li></ul><h3 dir="auto">设置和安装</h3><ul dir="auto"><li>重新组织了模式编辑器，使模式选择、翻译设置和叠加层外观更容易查找。优化了 macOS Sequoia 上的设置选择器样式。</li><li>从磁盘映像安装时，TranSeek 会在退出正在运行的副本之前关闭任何打开的编辑器。</li></ul><h3 dir="auto">安装</h3><p dir="auto">需要一台<strong>运行 macOS 15 或更高版本的 Apple 芯片 Mac</strong> 。启用<strong>辅助功能</strong>以进行键盘和控件导航，并<strong>启用屏幕录制</strong>以使用可识别屏幕文本的模式。</p>
             ]]></description>
-            <enclosure url="https://github.com/Tumerit-LLC/TranSeek/releases/download/v1.0.4/TranSeek-1.0.4-10004.Sparkle.zip" length="14443265" type="application/octet-stream" sparkle:edSignature="hwEkI4ImcepGqlOOck9wRIz91pKRP6Yge99e5cxYH6XZ3jhgAwyqbHYPEeWN2Po5PIp9PSdakCZk/zJqK0wdCw==" />
+            <enclosure url="https://github.com/Tumerit-LLC/TranSeek/releases/download/v1.0.4/TranSeek-1.0.4-10004.Sparkle.zip" length="14623611" type="application/octet-stream" sparkle:edSignature="Xs9lAuQBrM15cLwH91yaUyooAvTODnz2gmR1KFuY5+H4zeupR0tmCGk6yAr8+96V3TwdJMfuTlqGq5d7V+tEBw==" />
         </item>
         <item>
             <title>TranSeek 1.0.3</title>
@@ -198,6 +198,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 1mWqxOFMeLyUIxwH8rSAokFfoERFsfNAD+jXAyWnKo/okc3aXRB2fnu2w/IZLN6IbvU5Omf7rGN2z2j5eGRbCg==
+edSignature: sV5s+LJMTqYmSjgZPUUsP/RMP5+DH3mXpYn0K7yPecIU0thblD2l+gZKGUwAJ266waSBEiHNJq02hDLo9FA7AQ==
 length: 82821
 -->
