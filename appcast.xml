@@ -4,6 +4,40 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>×2 👆 TranSeek</title>
         <item>
+            <title>TranSeek 1.0.5</title>
+            <pubDate>Wed, 02 Dec 2026 19:03:39 +0000</pubDate>
+            <sparkle:version>10005</sparkle:version>
+            <sparkle:shortVersionString>1.0.5</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description xml:lang="en"><![CDATA[
+              <h1 dir="auto">TranSeek v1.0.5</h1>
+              <h2 dir="auto">What's new in TranSeek</h2>
+              <h3 dir="auto">Navigate more windows</h3>
+              <ul dir="auto">
+              <li>Create visual mappings for apps whose controls TranSeek can’t detect automatically, including some GTK apps. When Elements finds an unsupported window, use <strong>Shift–Command–E</strong> to open the overlay editor and place your own hints. Manage saved mappings in Settings under <strong>Unsupported</strong>.</li>
+              <li>Elements and Scroll can find targets in visible floating windows, including windows from apps in the background.</li>
+              <li>Elements can show native controls while browsers and apps built on Chromium are still exposing their web controls.</li>
+              </ul>
+              <h3 dir="auto">Scroll and keyboard layouts</h3>
+              <ul dir="auto">
+              <li>Scroll mode can find scrollable areas in macOS Notification Center.</li>
+              <li>Improved Scroll mode compatibility with keyboard layouts such as French AZERTY, where the top-row number keys type symbols by default.</li>
+              </ul>
+              <h3 dir="auto">Try TranSeek and get support</h3>
+              <ul dir="auto">
+              <li>Try TranSeek for seven days with Sign in with Apple. No payment card is required.</li>
+              <li>Settings shows when your trial ends and lets you check for a purchase.</li>
+              <li>A trial requires an internet connection at launch. You can continue offline while the app is running, up to the trial deadline.</li>
+              <li>Contact support or send a diagnostics report from Settings. TranSeek asks for confirmation before sending the report.</li>
+              <li>Hover over a shortcut key in Settings to see its name.</li>
+              </ul>
+              <h3 dir="auto">Installation</h3>
+              <p dir="auto">Requires an <strong>Apple silicon Mac running macOS 15 or later</strong>. Allow <strong>Accessibility</strong> for keyboard and control navigation, and <strong>Screen Recording</strong> for modes that recognize text on screen.</p>
+            ]]></description>
+            <enclosure url="https://github.com/Tumerit-LLC/TranSeek/releases/download/v1.0.5/TranSeek-1.0.5.Sparkle.zip" length="14658113" type="application/octet-stream" sparkle:edSignature="/o/c4nrfR+uGx5yYhjVqOMbkah+LEBgG8U8r/mKpRsGVZv8/5urm6FFMP0OUqZYNGVXEdTU8VqJ2SMgT2RAxAA==" />
+        </item>
+        <item>
             <title>TranSeek 1.0.4</title>
             <pubDate>Sun, 29 Nov 2026 16:59:34 +0000</pubDate>
             <sparkle:version>10004</sparkle:version>
@@ -198,6 +232,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: sV5s+LJMTqYmSjgZPUUsP/RMP5+DH3mXpYn0K7yPecIU0thblD2l+gZKGUwAJ266waSBEiHNJq02hDLo9FA7AQ==
-length: 82821
+edSignature: AjkDitpqIXu72siwgl2DkdVAmWDjkl6kHzWlj3YKU3EEHKx5b+yKq5EMPoVKp7g+CCjJm/RzWZxOsyIFm9IvCA==
+length: 85783
 -->
