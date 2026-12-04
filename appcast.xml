@@ -68,7 +68,7 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
             <description xml:lang="zh-Hans"><![CDATA[
               <h1 dir="auto">TranSeek v1.0.5</h1><h2 dir="auto"> TranSeek 的新特性</h2><h3 dir="auto">浏览更多窗口</h3><ul dir="auto"><li>为 TranSeek 无法自动检测控件的应用（包括某些 GTK 应用）创建视觉映射。当 Elements 检测到不支持的窗口时，请使用<strong>Shift-Command-E</strong>打开叠加编辑器并添加您自己的提示。在“设置”的<strong>“不支持”</strong>选项下管理已保存的映射。</li><li> Elements 和 Scroll 可以找到可见浮动窗口中的目标，包括来自后台应用程序的窗口。</li><li>元素可以显示原生控件，而基于 Chromium 构建的浏览器和应用程序仍然会公开它们的 Web 控件。</li></ul><h3 dir="auto">滚动和键盘布局</h3><ul dir="auto"><li>滚动模式可以找到 macOS 通知中心中的可滚动区域。</li><li>改进了滚动模式与键盘布局（例如法式 AZERTY）的兼容性，在法式 AZERTY 键盘布局中，顶行数字键默认输入符号。</li></ul><h3 dir="auto">试试 TranSeek 并获取支持</h3><ul dir="auto"><li>使用 Apple 登录即可免费试用 TranSeek 七天。无需支付卡。</li><li>设置中会显示您的试用期何时结束，并允许您检查是否已购买。</li><li>试用版启动时需要连接互联网。在试用期结束前，您可以在应用运行期间离线继续使用。</li><li>请联系客服或通过“设置”发送诊断报告。TranSeek 会在发送报告前请求确认。</li><li>将鼠标悬停在“设置”中的快捷键上即可查看其名称。</li></ul><h3 dir="auto">安装</h3><p dir="auto">需要一台<strong>运行 macOS 15 或更高版本的 Apple 芯片 Mac</strong> 。启用<strong>辅助功能</strong>以进行键盘和控件导航，并<strong>启用屏幕录制</strong>以使用可识别屏幕文本的模式。</p>
             ]]></description>
-            <enclosure url="https://github.com/Tumerit-LLC/TranSeek/releases/download/v1.0.5/TranSeek-1.0.5.Sparkle.zip" length="14658115" type="application/octet-stream" sparkle:edSignature="1jmHOTAYli00A7TBuLzfiUowlMYs8L/xQba/tKcMcy7I9y0LCuVXfOQzPdGI67v1lqlmu//J5sD0hLHY11BfBA==" />
+            <enclosure url="https://github.com/Tumerit-LLC/TranSeek/releases/download/v1.0.5/TranSeek-1.0.5.Sparkle.zip" length="14658139" type="application/octet-stream" sparkle:edSignature="+TRexSidnT5dLwd2XLgATbZ+WmHgDJ2a+E541oGi+dR2iQOFnyNVNdnXnUmxsvATD2bT2NPSCh2oHHaQPa6xDQ==" />
         </item>
         <item>
             <title>TranSeek 1.0.4</title>
@@ -265,6 +265,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: A2GdQVrRx+3hxBenDK/nFML4F/gwYUTv+YEnN9WbwlBCxIULncfIBegB2Z3m+Km8AIVNuWyK7TumqfMOIreRCQ==
+edSignature: mHqAKvyZC4qKF7zXTVMiF8N225zwBgSoKPg3PBu2j58mGTuSTo6QuFYrh0COCunLdS2WsveBcoo1/DP6O99mDQ==
 length: 117385
 -->
