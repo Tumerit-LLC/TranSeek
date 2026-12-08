@@ -2,7 +2,7 @@ name: Localize Sparkle release notes
 
 on:
   release:
-    types: [published, edited]
+    types: [published]
   workflow_dispatch:
     inputs:
       tag:

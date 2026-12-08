@@ -211,4 +211,9 @@ def main():
 
 
 if __name__ == "__main__":
+    event_path = os.environ.get("GITHUB_EVENT_PATH")
+    if os.environ.get("GITHUB_EVENT_NAME") == "release" and event_path:
+        if json.loads(Path(event_path).read_text(encoding="utf-8")).get("action") == "edited":
+            print("Skipping automatic sync after a release edit.")
+            sys.exit(0)
     main()
