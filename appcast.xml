@@ -11,15 +11,48 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
             <description xml:lang="en"><![CDATA[
-              <h1>TranSeek v1.1.1</h1>
-              <h2>What's new in TranSeek</h2>
-              <h2>Hover and keyboard navigation</h2>
-              <ul>
+              <h1 dir="auto">TranSeek v1.1.1</h1>
+              <h2 dir="auto">What's new in TranSeek</h2>
+              <h2 dir="auto">Hover and keyboard navigation</h2>
+              <ul dir="auto">
               <li><strong>Hover to Translate now works while Translate All is open.</strong> Hover over a word to see its translation in a separate bubble while keeping the full translation visible.</li>
               <li>The <strong>Universal Translation</strong> and <strong>Hover to Translate</strong> switches now match the other controls in the mode editor.</li>
               </ul>
-              <h3>Installation</h3>
-              <p>Requires an <strong>Apple silicon Mac running macOS 15 or later</strong>. Allow <strong>Accessibility</strong> for keyboard and control navigation, and <strong>Screen Recording</strong> for modes that recognize text on screen.</p>
+              <h3 dir="auto">Installation</h3>
+              <p dir="auto">Requires an <strong>Apple silicon Mac running macOS 15 or later</strong>. Allow <strong>Accessibility</strong> for keyboard and control navigation, and <strong>Screen Recording</strong> for modes that recognize text on screen.</p>
+            ]]></description>
+            <description xml:lang="ar"><![CDATA[
+              <h1 style=";text-align:right;direction:rtl">TranSeek v1.1.1</h1><h2 style=";text-align:right;direction:rtl"> ما الجديد في ترانسيك</h2><h2 style=";text-align:right;direction:rtl"> التنقل باستخدام التمرير ولوحة المفاتيح</h2><ul style=";text-align:right;direction:rtl"><li style=";text-align:right;direction:rtl"> <strong>أصبح بإمكانك الآن استخدام ميزة &quot;التحريك للترجمة&quot; أثناء فتح نافذة &quot;ترجمة الكل&quot;.</strong> مرر مؤشر الماوس فوق كلمة لعرض ترجمتها في نافذة منفصلة مع إبقاء الترجمة الكاملة ظاهرة.</li><li style=";text-align:right;direction:rtl"> أصبحت مفاتيح <strong>الترجمة الشاملة</strong> <strong>والتحويم للترجمة</strong> الآن متوافقة مع عناصر التحكم الأخرى في محرر الوضع.</li></ul><h3 style=";text-align:right;direction:rtl"> تثبيت</h3><p style=";text-align:right;direction:rtl"> يتطلب <strong>جهاز ماك من نوع Apple Silicon يعمل بنظام macOS 15 أو أحدث</strong> . فعّل خيار <strong>&quot;إمكانية الوصول&quot;</strong> للوحة المفاتيح وأدوات التحكم، وخيار <strong>&quot;تسجيل الشاشة&quot;</strong> للأوضاع التي تتعرف على النصوص المعروضة على الشاشة.</p>
+            ]]></description>
+            <description xml:lang="de"><![CDATA[
+              <h1 dir="auto">TranSeek v1.1.1</h1><h2 dir="auto"> Was ist neu in TranSeek?</h2><h2 dir="auto"> Navigation per Mauszeiger und Tastatur</h2><ul dir="auto"><li> <strong>Die Funktion „Zum Übersetzen bewegen“ funktioniert jetzt auch, wenn „Alles übersetzen“ geöffnet ist.</strong> Bewegen Sie den Mauszeiger über ein Wort, um dessen Übersetzung in einem separaten Fenster anzuzeigen, während die vollständige Übersetzung weiterhin sichtbar bleibt.</li><li> Die Schalter <strong>„Universelle Übersetzung“</strong> und <strong>„Zum Übersetzen bewegen“</strong> entsprechen nun den anderen Steuerelementen im Modus-Editor.</li></ul><h3 dir="auto"> Installation</h3><p dir="auto"> Erfordert einen <strong>Apple Silicon Mac mit macOS 15 oder neuer</strong> . Aktivieren Sie <strong>die Bedienungshilfen</strong> für die Tastatur- und Steuerungsnavigation sowie <strong>die Bildschirmaufnahme</strong> für Modi, die Text auf dem Bildschirm erkennen.</p>
+            ]]></description>
+            <description xml:lang="es"><![CDATA[
+              <h1 dir="auto">TranSeek v1.1.1</h1><h2 dir="auto"> Novedades en TranSeek</h2><h2 dir="auto"> Navegación mediante desplazamiento del cursor y teclado</h2><ul dir="auto"><li> <strong>La función Traducir ahora funciona mientras la opción Traducir todo está abierta.</strong> Coloca el cursor sobre una palabra para ver su traducción en una burbuja aparte, manteniendo visible la traducción completa.</li><li> Los interruptores <strong>de Traducción universal</strong> y <strong>Traducción al pasar el ratón por encima</strong> ahora coinciden con los demás controles del editor de modos.</li></ul><h3 dir="auto"> Instalación</h3><p dir="auto"> Requiere un <strong>Mac con procesador Apple Silicon y macOS 15 o posterior</strong> . Habilita <strong>la accesibilidad</strong> para la navegación con teclado y controles, y <strong>la grabación de pantalla</strong> para los modos que reconocen texto en pantalla.</p>
+            ]]></description>
+            <description xml:lang="fr"><![CDATA[
+              <h1 dir="auto">TranSeek v1.1.1</h1><h2 dir="auto"> Quoi de neuf dans TranSeek</h2><h2 dir="auto"> Navigation au survol et au clavier</h2><ul dir="auto"><li> <strong>La fonction « Survoler pour traduire » fonctionne désormais même lorsque « Tout traduire » est ouvert.</strong> Survolez un mot pour afficher sa traduction dans une bulle séparée tout en conservant la traduction complète visible.</li><li> Les options <strong>« Traduction universelle »</strong> et <strong>« Survoler pour traduire »</strong> correspondent désormais aux autres commandes de l&#39;éditeur de mode.</li></ul><h3 dir="auto"> Installation</h3><p dir="auto"> Nécessite un <strong>Mac équipé d’une puce Apple Silicon et exécutant macOS 15 ou une version ultérieure</strong> . Autorisez <strong>l’accessibilité</strong> pour la navigation au clavier et les commandes, ainsi que <strong>l’enregistrement d’écran</strong> pour les modes de reconnaissance de texte.</p>
+            ]]></description>
+            <description xml:lang="it"><![CDATA[
+              <h1 dir="auto">TranSeek v1.1.1</h1><h2 dir="auto"> Novità di TranSeek</h2><h2 dir="auto"> Navigazione tramite passaggio del mouse e tastiera</h2><ul dir="auto"><li> <strong>Ora la funzione &quot;Traduci passando il mouse sopra la parola&quot; funziona anche quando è aperta la funzione &quot;Traduci tutto&quot;.</strong> Passa il mouse sopra una parola per visualizzarne la traduzione in una finestra separata, mantenendo visibile anche la traduzione completa.</li><li> Le opzioni <strong>&quot;Traduzione universale&quot;</strong> e <strong>&quot;Traduci al passaggio del mouse&quot;</strong> ora corrispondono agli altri controlli presenti nell&#39;editor di modalità.</li></ul><h3 dir="auto"> Installazione</h3><p dir="auto"> Richiede un <strong>Mac con processore Apple Silicon e sistema operativo macOS 15 o versioni successive</strong> . Abilita <strong>Accessibilità</strong> per la navigazione tramite tastiera e controlli e <strong>Registrazione schermo</strong> per le modalità che riconoscono il testo sullo schermo.</p>
+            ]]></description>
+            <description xml:lang="ja"><![CDATA[
+              <h1 dir="auto">TranSeek v1.1.1</h1><h2 dir="auto"> TranSeekの新機能</h2><h2 dir="auto">ホバーとキーボードによるナビゲーション</h2><ul dir="auto"><li><strong>「すべて翻訳」が開いている状態でも、「カーソルを合わせて翻訳」が使えるようになりました。</strong>単語にカーソルを合わせると、元の翻訳文が表示されたまま、別の吹き出しにその単語の翻訳が表示されます。</li><li> <strong>「ユニバーサル翻訳」</strong>と<strong>「マウスオーバーで翻訳」の</strong>スイッチが、モードエディタ内の他のコントロールと一致するようになりました。</li></ul><h3 dir="auto">インストール</h3><p dir="auto"><strong>macOS 15以降を搭載したAppleシリコン搭載Macが</strong>必要です。キーボードとコントロールによるナビゲーションには<strong>アクセシビリティを</strong>有効にし、画面上のテキストを認識するモードには<strong>画面録画を</strong>有効にしてください。</p>
+            ]]></description>
+            <description xml:lang="ko"><![CDATA[
+              <h1 dir="auto">TranSeek v1.1.1</h1><h2 dir="auto"> TranSeek의 새로운 소식은 무엇인가요?</h2><h2 dir="auto"> 마우스 오버 및 키보드 탐색</h2><ul dir="auto"><li> <strong>이제 &#39;모두 번역&#39;이 열려 있는 동안에도 마우스 커서를 올려놓으면 번역이 표시됩니다.</strong> 단어 위에 마우스 커서를 올리면 별도의 말풍선에 번역 내용이 표시되고, 전체 번역 내용도 계속 볼 수 있습니다.</li><li> 이제 <strong>범용 번역</strong> 및 <strong>마우스 오버 시 번역</strong> 스위치가 모드 편집기의 다른 컨트롤과 일치합니다.</li></ul><h3 dir="auto"> 설치</h3><p dir="auto"> <strong>macOS 15 이상이 설치된 Apple Silicon Mac이</strong> 필요합니다. 키보드 및 제어 탐색을 위해 <strong>손쉬운 사용을</strong> 허용하고, 화면의 텍스트를 인식하는 모드를 사용하려면 <strong>화면 녹화를</strong> 허용하십시오.</p>
+            ]]></description>
+            <description xml:lang="pt-BR"><![CDATA[
+              <h1 dir="auto">TranSeek v1.1.1</h1><h2 dir="auto"> O que há de novo no TranSeek</h2><h2 dir="auto"> Navegação por cursor e teclado</h2><ul dir="auto"><li> <strong>Agora, a opção &quot;Traduzir ao passar o cursor&quot; funciona mesmo com a opção &quot;Traduzir tudo&quot; aberta.</strong> Ao passar o cursor sobre uma palavra, você verá sua tradução em uma janela separada, mantendo a tradução completa visível.</li><li> As opções <strong>Tradução Universal</strong> e <strong>Traduzir ao passar o cursor</strong> agora correspondem aos outros controles no editor de modos.</li></ul><h3 dir="auto"> Instalação</h3><p dir="auto"> Requer um <strong>Mac com Apple Silicon executando macOS 15 ou posterior</strong> . Ative <strong>a Acessibilidade</strong> para navegação por teclado e controles, e <strong>a Gravação de Tela</strong> para modos que reconhecem texto na tela.</p>
+            ]]></description>
+            <description xml:lang="ru"><![CDATA[
+              <h1 dir="auto">TranSeek v1.1.1</h1><h2 dir="auto"> Что нового в TranSeek?</h2><h2 dir="auto"> Навигация с помощью наведения курсора и клавиатуры.</h2><ul dir="auto"><li> <strong>Функция «Перевести при наведении курсора» теперь работает, даже когда открыта функция «Перевести все».</strong> Наведите курсор на слово, чтобы увидеть его перевод в отдельном всплывающем окне, при этом полный перевод останется видимым.</li><li> Переключатели <strong>«Универсальный перевод»</strong> и <strong>«Перевод при наведении курсора»</strong> теперь соответствуют остальным элементам управления в редакторе режимов.</li></ul><h3 dir="auto"> Установка</h3><p dir="auto"> Требуется <strong>компьютер Mac с процессором Apple Silicon и операционной системой macOS 15 или более поздней версии</strong> . Разрешите <strong>использование специальных возможностей</strong> для навигации с помощью клавиатуры и элементов управления, а также <strong>запись экрана</strong> для режимов, распознающих текст на экране.</p>
+            ]]></description>
+            <description xml:lang="uk"><![CDATA[
+              <h1 dir="auto">TranSeek версії 1.1.1</h1><h2 dir="auto"> Що нового в TranSeek</h2><h2 dir="auto"> Навігація натисненням курсора та клавіатурою</h2><ul dir="auto"><li> <strong>Функція «Перекласти наведеним курсором» тепер працює, навіть коли відкрито «Перекласти все».</strong> Наведіть курсор на слово, щоб побачити його переклад в окремій бульбашці, залишаючи повний переклад видимим.</li><li> Перемикачі <strong>«Універсальний переклад»</strong> та <strong>«Наведення курсора для перекладу»</strong> тепер відповідають іншим елементам керування в редакторі режимів.</li></ul><h3 dir="auto"> Встановлення</h3><p dir="auto"> Потрібен <strong>Apple Silicon Mac з macOS 15 або пізнішої версії</strong> . Увімкніть <strong>доступ</strong> до клавіатури та керування навігацією, а також <strong>режим запису екрана</strong> для режимів розпізнавання тексту на екрані.</p>
+            ]]></description>
+            <description xml:lang="zh-Hans"><![CDATA[
+              <h1 dir="auto">TranSeek v1.1.1</h1><h2 dir="auto"> TranSeek 的新特性</h2><h2 dir="auto">悬停和键盘导航</h2><ul dir="auto"><li><strong>现在，即使“全部翻译”功能已开启，“悬停翻译”功能也可用。</strong>将鼠标悬停在某个单词上，即可在单独的气泡中查看其翻译，同时完整的翻译文本仍然可见。</li><li> <strong>“通用翻译”</strong>和<strong>“悬停翻译”</strong>开关现在与模式编辑器中的其他控件保持一致。</li></ul><h3 dir="auto">安装</h3><p dir="auto">需要一台<strong>运行 macOS 15 或更高版本的 Apple 芯片 Mac</strong> 。启用<strong>辅助功能</strong>以进行键盘和控件导航，并<strong>启用屏幕录制</strong>以使用可识别屏幕文本的模式。</p>
             ]]></description>
             <enclosure url="https://github.com/Tumerit-LLC/TranSeek/releases/download/v1.1.1/TranSeek-1.1.1.Sparkle.zip" length="14747935" type="application/octet-stream" sparkle:edSignature="3MeRBYryQek8ZsDh78zEpQIdlcOwwsfPt6dCZutPGwRJYOA+GYyt6W7PA8IGLwTmoEomC00lZH2eiWscehT/Cg==" />
         </item>
@@ -316,6 +349,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 0VyzWNWmyxfb4GA27DT4bKDUcN1J+iQUm28wrSYBkwTan0aG0uwSVunewo8Gi8zbw2KZ3L20STbfkzx6JRT1BQ==
-length: 121707
+edSignature: MNnDvf4ZV/MvLti4rDnxAl9pSST/9/e2uYr6rH3nr13ItZnLM48zCdN7JGtLtXJjsSMCAXcpk/l7+aCCYJMnCQ==
+length: 134934
 -->
