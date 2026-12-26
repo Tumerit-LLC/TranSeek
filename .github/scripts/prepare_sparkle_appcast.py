@@ -4,6 +4,7 @@ import json
 import os
 import plistlib
 import re
+import struct
 import subprocess
 import sys
 import tempfile
@@ -97,14 +98,24 @@ def prepare(tag, repository, token, resync_archive=False):
         build = str(info.get("CFBundleVersion", ""))
         if not build.isdecimal():
             raise ValueError("Expected a numeric CFBundleVersion")
-        subprocess.run(["swift", ".github/scripts/verify_sparkle_signature.swift", PUBLIC_KEY, signature, str(archive)], check=True)
+        if sys.platform == "darwin":
+            subprocess.run(["swift", ".github/scripts/verify_sparkle_signature.swift", PUBLIC_KEY, signature, str(archive)], check=True)
+        else:
+            public_key = Path(directory) / "public-key.der"
+            ed25519_subject_public_key_info = bytes.fromhex("302a300506032b6570032100")
+            public_key.write_bytes(ed25519_subject_public_key_info + base64.b64decode(PUBLIC_KEY, validate=True))
+            sidecar.write_bytes(base64.b64decode(signature, validate=True))
+            subprocess.run([
+                "openssl", "pkeyutl", "-verify", "-pubin", "-keyform", "DER",
+                "-inkey", str(public_key), "-rawin", "-in", str(archive),
+                "-sigfile", str(sidecar),
+            ], check=True)
 
         with zipfile.ZipFile(archive) as zipped:
-            executable = Path(directory) / "TranSeek"
-            executable.write_bytes(zipped.read("TranSeek.app/Contents/MacOS/TranSeek"))
-        architectures = subprocess.check_output(["lipo", "-archs", str(executable)], text=True).split()
-        if architectures != ["arm64"]:
-            raise ValueError("Expected an arm64 TranSeek executable")
+            with zipped.open("TranSeek.app/Contents/MacOS/TranSeek") as executable:
+                header = executable.read(12)
+        if len(header) != 12 or struct.unpack("<II", header[:8]) != (0xFEEDFACF, 0x0100000C):
+            raise ValueError("Expected a thin arm64 TranSeek executable")
 
     source = APPCAST.read_text(encoding="utf-8")
     updated = update_feed(source, release, archive_asset, info, signature, resync_archive)
