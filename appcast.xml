@@ -4,6 +4,26 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>×2 👆 TranSeek</title>
         <item>
+            <title>TranSeek 1.1.1</title>
+            <pubDate>Sat, 26 Dec 2026 18:12:18 +0000</pubDate>
+            <sparkle:version>10101</sparkle:version>
+            <sparkle:shortVersionString>1.1.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description xml:lang="en"><![CDATA[
+              <h1>TranSeek v1.1.1</h1>
+              <h2>What's new in TranSeek</h2>
+              <h2>Hover and keyboard navigation</h2>
+              <ul>
+              <li><strong>Hover to Translate now works while Translate All is open.</strong> Hover over a word to see its translation in a separate bubble while keeping the full translation visible.</li>
+              <li>The <strong>Universal Translation</strong> and <strong>Hover to Translate</strong> switches now match the other controls in the mode editor.</li>
+              </ul>
+              <h3>Installation</h3>
+              <p>Requires an <strong>Apple silicon Mac running macOS 15 or later</strong>. Allow <strong>Accessibility</strong> for keyboard and control navigation, and <strong>Screen Recording</strong> for modes that recognize text on screen.</p>
+            ]]></description>
+            <enclosure url="https://github.com/Tumerit-LLC/TranSeek/releases/download/v1.1.1/TranSeek-1.1.1.Sparkle.zip" length="14747935" type="application/octet-stream" sparkle:edSignature="3MeRBYryQek8ZsDh78zEpQIdlcOwwsfPt6dCZutPGwRJYOA+GYyt6W7PA8IGLwTmoEomC00lZH2eiWscehT/Cg==" />
+        </item>
+        <item>
             <title>TranSeek 1.1.0</title>
             <pubDate>Wed, 23 Dec 2026 20:39:24 +0000</pubDate>
             <sparkle:version>10100</sparkle:version>
@@ -296,6 +316,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: a6usHy9+lFODX8ZlDldPZrGEG3cVTgatBFPFKAAi8jfUT04pKimWtVGCfFPqxteq0GMFwGLSU/IfCxLT06uiAQ==
-length: 120093
+edSignature: 0VyzWNWmyxfb4GA27DT4bKDUcN1J+iQUm28wrSYBkwTan0aG0uwSVunewo8Gi8zbw2KZ3L20STbfkzx6JRT1BQ==
+length: 121707
 -->
